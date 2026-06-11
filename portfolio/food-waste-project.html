@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Waste Solution Project</title>
+  <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+
+  <!-- NAVIGATION HEADER -->
+  <header class="navbar">
+    <nav class="nav-container">
+      <h1 class="logo">My Portfolio</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">← Back to Portfolio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- PROJECT HERO -->
+  <section class="project-hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Food Waste Solution</h1>
+      <p class="hero-tagline">Educational website raising awareness about food waste with multilingual support and accessibility features</p>
+      <div class="project-meta">
+        <span class="meta-badge">2025</span>
+        <span class="meta-badge">HTML5</span>
+        <span class="meta-badge">CSS3</span>
+        <span class="meta-badge">Accessibility</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT DETAILS -->
+  <section class="project-details">
+    
+    <!-- OVERVIEW -->
+    <div class="detail-section">
+      <h2>Project Overview</h2>
+      <p>The Food Waste Solution is an educational platform designed to raise awareness about the global food waste crisis. The site provides actionable solutions to reduce food waste, with a focus on accessibility and inclusivity. Users can learn facts, explore practical solutions, and understand the environmental and economic impact of food waste.</p>
+    </div>
+
+    <!-- KEY FEATURES -->
+    <div class="detail-section">
+      <h2>Key Features</h2>
+      <ul class="features-list">
+        <li><strong>Multilingual Support:</strong> Available in English, Deutsch (German), and Español (Spanish)</li>
+        <li><strong>Accessibility First:</strong> Large text mode for users with vision impairments</li>
+        <li><strong>Responsive Design:</strong> Works seamlessly on desktop, tablet, and mobile devices</li>
+        <li><strong>Solution Cards:</strong> Three actionable solutions presented in easy-to-read sections</li>
+        <li><strong>Educational Facts Page:</strong> 6 data-driven facts about food waste with economic and environmental impacts</li>
+        <li><strong>CSS Variables System:</strong> Unified styling with scale-based accessibility modes</li>
+        <li><strong>Semantic HTML5:</strong> Clean, maintainable code following web standards</li>
+      </ul>
+    </div>
+
+    <!-- WHAT I LEARNED -->
+    <div class="detail-section">
+      <h2>What I Learned</h2>
+      <ul class="learning-list">
+        <li>Building responsive websites that work across all device sizes</li>
+        <li>Implementing accessibility features like large text modes without JavaScript</li>
+        <li>Using CSS variables and the calc() function for scalable design systems</li>
+        <li>Creating multilingual websites with proper language support</li>
+        <li>Organizing large CSS files with comments and logical sections</li>
+        <li>Semantic HTML structure for better SEO and accessibility</li>
+        <li>Fixing layout issues like flexbox wrapping and hover effects</li>
+      </ul>
+    </div>
+
+    <!-- TECHNOLOGIES -->
+    <div class="detail-section">
+      <h2>Technologies Used</h2>
+      <div class="tech-grid">
+        <div class="tech-card">
+          <h3>HTML5</h3>
+          <p>Semantic markup for accessible structure</p>
+        </div>
+        <div class="tech-card">
+          <h3>CSS3</h3>
+          <p>Flexbox, CSS variables, and media queries</p>
+        </div>
+        <div class="tech-card">
+          <h3>Accessibility</h3>
+          <p>data-size attributes for scale control</p>
+        </div>
+        <div class="tech-card">
+          <h3>Responsive Design</h3>
+          <p>Mobile-first approach with breakpoints</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE STRUCTURE -->
+    <div class="detail-section">
+      <h2>Project Pages</h2>
+      <p>The project includes <strong>12 HTML files</strong> organized for scalability:</p>
+      <div class="file-structure">
+        <p><strong>Regular Pages (Normal Size):</strong></p>
+        <ul>
+          <li>indexEN.html — English solutions page</li>
+          <li>indexDE.html — German solutions page</li>
+          <li>indexES.html — Spanish solutions page</li>
+          <li>factsEN.html — English facts page</li>
+          <li>factsDE.html — German facts page</li>
+          <li>factsES.html — Spanish facts page</li>
+        </ul>
+        <p><strong>Accessible Pages (Large Text Mode):</strong></p>
+        <ul>
+          <li>BIGindexEN.html, BIGindexDE.html, BIGindexES.html</li>
+          <li>BIGfactsEN.html, BIGfactsDE.html, BIGfactsES.html</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- CHALLENGES & SOLUTIONS -->
+    <div class="detail-section">
+      <h2>Challenges & Solutions</h2>
+      <div class="challenge-box">
+        <h3>Challenge: Duplicate Stylesheets</h3>
+        <p><strong>Problem:</strong> Maintaining separate style.css and BIGstyle.css led to inconsistencies.</p>
+        <p><strong>Solution:</strong> Refactored into a single CSS file using variables and a body[data-size="large"] selector to scale sizes proportionally.</p>
+      </div>
+      <div class="challenge-box">
+        <h3>Challenge: Layout Breaking</h3>
+        <p><strong>Problem:</strong> Adding flex-wrap and gap caused the middle project section to break on regular pages.</p>
+        <p><strong>Solution:</strong> Removed flex-wrap to keep sections in a single row while maintaining spacing.</p>
+      </div>
+      <div class="challenge-box">
+        <h3>Challenge: No JavaScript</h3>
+        <p><strong>Problem:</strong> Creating an accessible size toggle without JavaScript.</p>
+        <p><strong>Solution:</strong> Used separate HTML files with data attributes and CSS variables to handle different size modes purely with CSS.</p>
+      </div>
+    </div>
+
+    <!-- LINKS -->
+    <div class="detail-section links-section">
+      <h2>View the Project</h2>
+      <div class="project-links">
+        <a href="../food-waste/indexEN.html" class="project-btn">Open English Version</a>
+        <a href="../food-waste/indexDE.html" class="project-btn">Open German Version</a>
+        <a href="../food-waste/indexES.html" class="project-btn">Open Spanish Version</a>
+        <a href="../food-waste/BIGindexEN.html" class="project-btn large-btn">Open Large Text Version</a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; 2025 My Portfolio. Built with HTML5 and CSS3.</p>
+  </footer>
+
+</body>
+</html>

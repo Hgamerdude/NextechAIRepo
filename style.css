@@ -1,103 +1,182 @@
+/* CSS VARIABLES - Change scale here for different size modes */
+:root {
+  --color-primary: #A8C38C;
+  --bg: #4F3B34;
+  --muted-bg: #594e4a;
+  --link-color: #b2e2f0;
+  --scale: 1;
+  --h1-size: calc(3.125rem * var(--scale));
+  --h2-size: calc(1.875rem * var(--scale));
+  --section-font: calc(1.5rem * var(--scale));
+  --link-font: calc(1.25rem * var(--scale));
+  --lang-font: calc(1.25rem * var(--scale));
+  --footer-font: calc(1.875rem * var(--scale));
+  --img-width: calc(400px * var(--scale));
+}
+
+/* LARGE/ACCESSIBLE MODE - Applied via body[data-size="large"] */
+body[data-size="large"] {
+  --scale: 1.4;
+  --h1-size: calc(3.125rem * var(--scale));
+  --h2-size: calc(1.875rem * var(--scale));
+  --section-font: calc(1.5rem * var(--scale));
+  --link-font: calc(1.25rem * var(--scale));
+  --lang-font: calc(1.25rem * var(--scale));
+  --footer-font: calc(1.875rem * var(--scale));
+  --img-width: calc(400px * var(--scale));
+}
+
 /* HEADER and BODY */
 h1 {
-    text-align:center;
-    margin:5px;
-    color: #A8C38C;
-    font-size: 50px;
+  text-align: center;
+  margin: 0.3rem;
+  color: var(--color-primary);
+  font-size: var(--h1-size);
 }
+
 h2 {
-    text-align:center;
-    margin:5px;
-    color: #A8C38C;
-    font-size: 30px;
+  text-align: center;
+  margin: 0.3rem;
+  color: var(--color-primary);
+  font-size: var(--h2-size);
 }
+
 body {
-    background-color:#4F3B34;
+  background-color: var(--bg);
+  color: var(--color-primary);
+  font-size: 1rem;
 }
+
 /* IMAGES */
 img {
   display: block;
   margin-left: auto;
   margin-right: auto;
-  width:400px;
+  width: var(--img-width);
+  max-width: 100%;
+  height: auto;
 }
+
 .glasses {
-    position: fixed;
-    top: 870px;
-    right: 22px;
-    width: 100px;
-    cursor: pointer;
-    border-radius: 20%;
-    shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  position: fixed;
+  top: 870px;
+  right: 22px;
+  width: 100px;
+  cursor: pointer;
+  border-radius: 20%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
+
 .circle {
-    position: fixed;
-    top: 810px;
-    right: 0.5px;
-    width: 150px;
-    cursor: pointer;
+  position: fixed;
+  top: 810px;
+  right: 0.5px;
+  width: 150px;
+  cursor: pointer;
 }
 
 /* SECTIONS */
 .section-container {
-    display:flex;
-    justify-content:space-between;
+  display: flex;
+  justify-content: space-between;
 }
+
 .section {
-    border: 5px #A8C38C solid;
-    margin:5px;
-    color: #A8C38C;
-    display: block;
-    text-align: center;
-    margin-top: 10px;
-    font-size: 24px;
-    background-color: #594e4a;
+  border: 5px var(--color-primary) solid;
+  margin: 5px;
+  color: var(--color-primary);
+  display: block;
+  text-align: center;
+  margin-top: 10px;
+  font-size: var(--section-font);
+  background-color: var(--muted-bg);
+  padding: 0.75rem;
 }
+
 .section:hover {
-  background-color:#594e4a;
-  font-size: 28px;
-  size: 28px;
+  background-color: var(--muted-bg);
+  font-size: calc(var(--section-font) * 1.17);
 }
+
+.section:focus-visible {
+  outline: 3px solid #ffd;
+  outline-offset: 3px;
+}
+
 /* LINKS */
 .Link {
-    color: #b2e2f0;
-    font-size: 20px;
-    text-align: center;
-    cursor: pointer;
+  color: var(--link-color);
+  font-size: var(--link-font);
+  text-align: center;
+  cursor: pointer;
+  display: inline-block;
 }
+
 .Link:hover {
-  background-color:#5c5755;
-  font-size: 23px;
+  background-color: #5c5755;
+  font-size: calc(var(--link-font) * 1.15);
   animation-name: myAnimation;
   animation-duration: 2s;
 }
+
+.Link:focus-visible {
+  outline: 3px solid #ffd;
+  outline-offset: 3px;
+}
+
 /* LANGUAGE STUFF */
 .navbar {
-    position: fixed;
-    font-size: 30px;
-    color: #A8C38C;
+  position: fixed;
+  font-size: 30px;
+  color: var(--color-primary);
 }
+
 .Lang {
-    color: #A8C38C;
-    font-size: 20px;
-    text-align: center;
-    cursor: pointer;
+  color: var(--color-primary);
+  font-size: var(--lang-font);
+  text-align: center;
+  cursor: pointer;
+  display: inline-block;
 }
+
 .Lang:hover {
-  background-color:#594e4a;
-  font-size: 23px;
+  background-color: var(--muted-bg);
+  font-size: calc(var(--lang-font) * 1.15);
   animation-name: myAnimation;
   animation-duration: 3s;
 }
+
+.Lang:focus-visible {
+  outline: 3px solid #ffd;
+  outline-offset: 3px;
+}
+
+a:focus-visible {
+  outline: 3px solid #ffd;
+  outline-offset: 3px;
+}
+
 /* FOOTER */
 .footer {
-    font-size: 30px;
-    color: #A8C38C;
-    text-align: center;
+  font-size: var(--footer-font);
+  color: var(--color-primary);
+  text-align: center;
 }
 
 /* ANIMATION */
 @keyframes myAnimation {
-  from {font-size: 23px;}
-  to {font-size: 33px;}
+  from {
+    font-size: var(--section-font);
+  }
+  to {
+    font-size: calc(var(--section-font) * 1.4);
+  }
+}
+
+/* ACCESSIBILITY - Respect user's motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
 }

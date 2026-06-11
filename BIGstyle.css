@@ -28,7 +28,7 @@ img {
     width: 100px;
     cursor: pointer;
     border-radius: 20%;
-    shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 .circle {
     position: fixed;
@@ -101,3 +101,4 @@ img {
   from {font-size: 35px;}
   to {font-size: 50px;}
 }
+    
